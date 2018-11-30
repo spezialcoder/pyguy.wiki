@@ -8,7 +8,7 @@ Functions:
 * get_values()                   "Gives a dictionary with information"
 * add_extra(theme,index)         "Adds any information"
 * edit(theme,index)              "Edit information"
-* sign_guy()                     "Signed instance so it can not be changed (Undo with "<name of instance> .sign = False"     "
+* sign_guy()                     "Signed instance so it can not be changed (Undo with "(name of instance).sign = False"     "
 
 --------------------------------------------------------------------------------------
 2. group(groupname)
