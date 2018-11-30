@@ -9,9 +9,9 @@ Functions:
 * edit(theme,index)              "Edit information"
 
 
-
-2. group(groupname)
 --------------------------------------------------------------------------------------
+2. group(groupname)
+
 * add(guy)                       "Add guy to group"
 * remove(guy)                    "Remove guy"
 * get_values()                   "Gives a dictionary with information"
